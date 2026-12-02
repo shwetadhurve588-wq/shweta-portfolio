@@ -37,7 +37,6 @@ Alternatively, run `npm run build` locally and drag the generated `dist` folder 
 ## Before sharing publicly
 
 - Add verified key-result metrics and the missing Street Food Network and Service Desk GitHub URLs.
-- Add your LinkedIn profile URL in `src/data.js`.
 - Add a Formspree endpoint if you want messages delivered without opening the visitor’s email app.
 - Confirm whether the IT Service Desk capstone and FireBlaze AI CFO participation are separate projects; both are listed in the supplied details.
 - Confirm the content and outcomes for repository-only projects currently marked for detail.

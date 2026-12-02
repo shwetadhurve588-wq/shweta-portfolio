@@ -8,7 +8,7 @@ export const portfolio = {
   phone: '9096599924',
   phoneLink: '+919096599924',
   github: 'https://github.com/shwetadhurve588-wq',
-  linkedin: '',
+  linkedin: 'https://www.linkedin.com/in/shweta-dhurve-94b894210/',
   portraitPath: '/shweta-avatar.png',
   resumePath: '/resume.pdf',
   formspreeEndpoint: '',
