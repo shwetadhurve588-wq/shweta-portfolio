@@ -1,4 +1,4 @@
-import { useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef } from 'react'
 import { Canvas, useFrame } from '@react-three/fiber'
 import { Float } from '@react-three/drei/core/Float.js'
 import * as THREE from 'three'
@@ -16,11 +16,25 @@ const points = [
 
 function Network() {
   const group = useRef()
+  const pointer = useRef(new THREE.Vector2())
+
+  useEffect(() => {
+    function updatePointer(event) {
+      pointer.current.set(
+        (event.clientX / window.innerWidth) * 2 - 1,
+        -(event.clientY / window.innerHeight) * 2 + 1,
+      )
+    }
+
+    window.addEventListener('pointermove', updatePointer, { passive: true })
+    return () => window.removeEventListener('pointermove', updatePointer)
+  }, [])
+
   useFrame((state) => {
     if (!group.current) return
     const scroll = window.scrollY / Math.max(window.innerHeight, 1)
-    group.current.rotation.y += (state.pointer.x * 0.08 - group.current.rotation.y) * 0.025
-    group.current.rotation.x += (state.pointer.y * 0.04 - group.current.rotation.x) * 0.025
+    group.current.rotation.y += (pointer.current.x * 0.08 - group.current.rotation.y) * 0.025
+    group.current.rotation.x += (pointer.current.y * 0.04 - group.current.rotation.x) * 0.025
     state.camera.position.y += (scroll * -0.12 - state.camera.position.y) * 0.012
   })
   const connections = useMemo(

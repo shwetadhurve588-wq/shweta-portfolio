@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, MotionConfig, motion, useReducedMotion } from 'framer-motion'
 import {
   ArrowDown,
   ArrowDownRight,
@@ -600,21 +600,23 @@ function App() {
   }, [])
 
   return (
-    <>
-      <a className="skip-link" href="#main">Skip to content</a>
-      <Navigation />
-      <main id="main">
-        <Hero sceneEnabled={sceneEnabled && !reducedMotion} />
-        <About />
-        <Skills />
-        <Projects />
-        <Education />
-        <Resume />
-        <Contact />
-      </main>
-      <Footer />
-      <div className="cursor-aura" aria-hidden="true" />
-    </>
+    <MotionConfig reducedMotion="user">
+      <>
+        <a className="skip-link" href="#main">Skip to content</a>
+        <Navigation />
+        <main id="main">
+          <Hero sceneEnabled={sceneEnabled && !reducedMotion} />
+          <About />
+          <Skills />
+          <Projects />
+          <Education />
+          <Resume />
+          <Contact />
+        </main>
+        <Footer />
+        <div className="cursor-aura" aria-hidden="true" />
+      </>
+    </MotionConfig>
   )
 }
 
