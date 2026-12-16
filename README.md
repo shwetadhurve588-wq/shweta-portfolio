@@ -1,42 +1,65 @@
-# Shweta Dhurve — Data Analyst Portfolio
+<div align="center">
 
-A responsive React portfolio with a motion-aware Three.js data-space background, project case studies, resume download, and a contact form that can use Formspree or fall back to email.
+# Shweta Dhurve
 
-## Run locally
+### Aspiring Data Analyst
 
-1. Install [Node.js](https://nodejs.org/) (Node 20.19+ or 22.12+).
-2. In this folder, run:
+**Turning raw data into clear, actionable business decisions.**
 
-   ```sh
-   npm install
-   npm run dev
-   ```
+[![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel) [![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/) [![Power%20BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/) [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 
-3. Open the local URL printed by Vite.
+[LinkedIn](https://www.linkedin.com/in/shweta-dhurve-94b894210/) · [Email](mailto:shwetadhurve588@gmail.com)
 
-Create a production build with `npm run build`. Preview it locally with `npm run preview`.
+</div>
 
-## Update portfolio content
+## About Me
 
-- Edit the text, skills, project details, contact links, and Formspree setting in [`src/data.js`](./src/data.js).
-- Replace `public/resume.pdf` with the latest resume PDF, keeping the same filename.
-- Replace `public/shweta-avatar.png` with your preferred profile image, keeping the same filename.
-- Project metrics, the Street Food Network repository URL, and the Service Desk capstone repository URL are intentionally marked for completion in `src/data.js`.
-- To enable direct form submission, create a free form at [Formspree](https://formspree.io/), then set `formspreeEndpoint` in `src/data.js` to its endpoint. Until then, the form opens the visitor’s default email app with the message filled in.
+I’m an aspiring data analyst who enjoys turning complex, messy data into clear reporting that helps teams make confident decisions. I approach problems with analytical thinking, careful validation, and clear communication—bringing structure to data and making its story easier to act on.
 
-## Free deployment with Netlify
+My interests include **data analytics, business intelligence, data visualization, and business insights**. I’m open to remote Data Analyst opportunities.
 
-1. Push this project to a GitHub repository.
-2. Sign in to [Netlify](https://www.netlify.com/) and choose **Add new site → Import an existing project**.
-3. Connect the GitHub repository.
-4. Set the build command to `npm run build` and the publish directory to `dist`.
-5. Choose **Deploy site**. Netlify will provide a public URL and redeploy on future pushes.
+## Technical Skills
 
-Alternatively, run `npm run build` locally and drag the generated `dist` folder into Netlify’s manual deploy area.
+- **Excel:** PivotTables, XLOOKUP/VLOOKUP, data validation, quality checks
+- **SQL:** MySQL, joins, aggregations, subqueries
+- **Power BI:** dashboards, DAX measures, Power Query, data modeling
+- **Python:** pandas, NumPy, Jupyter, Streamlit
 
-## Before sharing publicly
+## Featured Projects
 
-- Add verified key-result metrics and the missing Street Food Network and Service Desk GitHub URLs.
-- Add a Formspree endpoint if you want messages delivered without opening the visitor’s email app.
-- Confirm whether the IT Service Desk capstone and FireBlaze AI CFO participation are separate projects; both are listed in the supplied details.
-- Confirm the content and outcomes for repository-only projects currently marked for detail.
+- **[Supply Chain Control Tower](https://github.com/shwetadhurve588-wq/Supply-Chain-Control-Tower)** — Interactive dashboard for shipment and inventory CSVs, with input validation, bottleneck visibility, and inventory actions.
+- **[Executive E-Commerce Sales & Profitability](https://github.com/shwetadhurve588-wq/Executive-sales-dashboard)** — Executive KPI dashboard analyzing sales and profitability across products, regions, and time; includes measures for sales, profit, margin, order count, and average order value.
+- **[Customer Churn Prediction — Telecom](https://github.com/shwetadhurve588-wq/customer-churn-prediction-telecom)** — Customer analytics project exploring churn data and a prediction workflow to identify useful retention signals.
+- **[Customer Segmentation — RFM](https://github.com/shwetadhurve588-wq/customer-segmentation-rfm)** — RFM-based customer segmentation project.
+
+## Data Analytics Capabilities
+
+- **Data cleaning:** Tidy source data, validate quality, and surface errors before reporting.
+- **Exploratory data analysis:** Explore patterns and changes to understand what the data can tell us.
+- **SQL querying:** Join, filter, group, and aggregate data to answer practical business questions.
+- **Dashboard development:** Build focused Power BI reports with clear measures, filters, and definitions.
+- **Data visualization:** Present data in clear, useful visuals that make findings easier to understand.
+- **Business insights:** Explain what changed, why it matters, and where a team can take action.
+
+## Portfolio
+
+> **Live portfolio URL:** A deployed website URL is not currently listed in this repository. [View the portfolio repository](https://github.com/shwetadhurve588-wq/shweta-portfolio) for the source and project details.
+
+## Contact
+
+- **LinkedIn:** [linkedin.com/in/shweta-dhurve-94b894210](https://www.linkedin.com/in/shweta-dhurve-94b894210/)
+- **Email:** [shwetadhurve588@gmail.com](mailto:shwetadhurve588@gmail.com)
+
+## Run the Portfolio Locally
+
+1. Install **Node.js 20.19+ or 22.12+**.
+2. From the repository directory, run `npm install` and then `npm run dev`.
+3. Open the local URL printed by Vite. Use `npm run build` to create a production build, or `npm run preview` to preview it locally.
+
+### Deploy with Netlify
+
+Connect this GitHub repository to Netlify, set the build command to `npm run build` and the publish directory to `dist`, then deploy. Netlify will provide the public site URL. Alternatively, build locally and manually deploy the generated `dist` folder.
+
+### Update Portfolio Content
+
+Edit `src/data.js` to update the portfolio text, skills, projects, contact links, and form settings. Replace `public/resume.pdf` to update the resume while keeping the same filename.
