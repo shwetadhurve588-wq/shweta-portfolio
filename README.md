@@ -43,7 +43,7 @@ My interests include **data analytics, business intelligence, data visualization
 
 ## Portfolio
 
-> **Live portfolio URL:** A deployed website URL is not currently listed in this repository. [View the portfolio repository](https://github.com/shwetadhurve588-wq/shweta-portfolio) for the source and project details.
+> **Live portfolio:** [https://shweta-portfolio-h5a3.netlify.app/](https://shweta-portfolio-h5a3.netlify.app/)
 
 ## Contact
 
